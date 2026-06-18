@@ -1,0 +1,30 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;scroll-behavior:smooth}
+body{background:#0b0b0b;color:#fff}
+header{position:fixed;top:0;width:100%;background:rgba(10,10,10,.95);padding:18px 8%;z-index:9}
+nav{display:flex;justify-content:space-between;align-items:center}
+.logo{color:#FFD700;font-weight:700;font-size:28px}
+ul{display:flex;gap:28px;list-style:none}
+a{text-decoration:none;color:#fff}
+a:hover{color:#FFD700}
+.hero{min-height:100vh;display:flex;justify-content:space-between;align-items:center;padding:120px 8%;gap:40px}
+.content{max-width:600px}
+.hello{color:#FFD700}
+h1{font-size:64px;color:#FFD700}
+h2{font-size:34px;margin:10px 0 20px}
+.desc{line-height:1.8;color:#ddd}
+.buttons{margin-top:30px;display:flex;gap:15px}
+.btn{background:#FFD700;color:#000;padding:14px 26px;border-radius:30px;font-weight:600}
+.outline{background:transparent;color:#FFD700;border:2px solid #FFD700}
+.btn:hover,.outline:hover{box-shadow:0 0 20px #FFD700;transform:translateY(-3px)}
+.terminal{background:#141414;border:1px solid #FFD700;border-radius:18px;box-shadow:0 0 25px rgba(255,215,0,.25);padding:18px;width:360px}
+.bar{height:12px;background:linear-gradient(90deg,#ff5f56,#ffbd2e,#27c93f);border-radius:20px;margin-bottom:10px}
+pre{white-space:pre-wrap;color:#9cff9c}
+section{padding:90px 8%}
+section h2{text-align:center;color:#FFD700;margin-bottom:30px}
+.card{background:#151515;padding:25px;border-radius:16px;border:1px solid #2a2a2a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:20px}
+.grid div,.projects .card{text-align:center;padding:25px;background:#151515;border-radius:14px;transition:.3s}
+.grid div:hover,.projects .card:hover{transform:translateY(-8px);border:1px solid #FFD700;box-shadow:0 0 18px rgba(255,215,0,.3)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+footer{text-align:center;padding:25px;background:#111;color:#FFD700}
+@media(max-width:850px){.hero{flex-direction:column;text-align:center}ul{display:none}h1{font-size:48px}.terminal{width:100%}}

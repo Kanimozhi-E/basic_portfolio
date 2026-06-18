@@ -1,0 +1,1 @@
+Replace resume.pdf and contact links with your own details.
